@@ -13,7 +13,7 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 
-RUN chmod -R 777 /app
+
 
 # Create app directory
 WORKDIR /app
@@ -21,7 +21,8 @@ WORKDIR /app
 
 COPY backend/ /app/ 
 COPY scripts/ /app/scripts/
-    
+
+RUN chmod -R 777 /app
 
 # Development stage
 FROM base as development
