@@ -1256,3 +1256,478 @@ INFO:__main__:------------------------------
 INFO:__main__:Process - Average Time: 2.39e-03s, Average Peak Memory: 1.84 MB, Average Memory: 6.01e-01 MB
 INFO:__main__:Train - Average Time: 28.53s, Average Peak Memory: 1.07 MB, Average Memory: 0.65 MB
 INFO:__main__:Predict - Average Time: 1.35e-03s, Average Peak Memory: 0.03 MB, Average Memory: 5.27e-03 MB, Average MSE: 0.010436, Average R2: 0.997853
+INFO:fivedreg.neural_net:Random seed set to 1
+INFO:__main__:Running Small Dataset...
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0024437904357910156, Peak Memory: 0.217775 MB, Average Memory: 0.088013 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0041 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0023 | Val Loss: 0.0029 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 6.570184707641602, Peak Memory: 58.996221 MB, Average Memory: 57.815002 MB
+INFO:__main__:Predict - Time: 0.010288476943969727, Peak Memory: 0.011072 MB, Average Memory: 0.00808 MB
+INFO:__main__:MSE: 0.015334366525438495, R2: 0.9972083786285706.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0025157928466796875, Peak Memory: 0.193253 MB, Average Memory: 0.063179 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0050 | Val Loss: 0.0047 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0022 | Val Loss: 0.0045 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 3.1099767684936523, Peak Memory: 0.167265 MB, Average Memory: 0.116047 MB
+INFO:__main__:Predict - Time: 0.0013415813446044922, Peak Memory: 0.003835 MB, Average Memory: 0.000859 MB
+INFO:__main__:MSE: 0.011465490131202937, R2: 0.9977038244764089.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0019373893737792969, Peak Memory: 0.191469 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0024 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0026 | Val Loss: 0.0035 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 2.737501859664917, Peak Memory: 0.154316 MB, Average Memory: 0.102855 MB
+INFO:__main__:Predict - Time: 0.0010135173797607422, Peak Memory: 0.003865 MB, Average Memory: 0.000905 MB
+INFO:__main__:MSE: 0.013180117915987132, R2: 0.9972786097813104.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.002161264419555664, Peak Memory: 0.191445 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0025 | Val Loss: 0.0049 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0034 | Val Loss: 0.0036 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 4 s.
+INFO:__main__:Train - Time: 3.834094524383545, Peak Memory: 0.172025 MB, Average Memory: 0.120213 MB
+INFO:__main__:Predict - Time: 0.0017812252044677734, Peak Memory: 0.003841 MB, Average Memory: 0.000905 MB
+INFO:__main__:MSE: 0.017528964803837803, R2: 0.9969283306712329.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0032176971435546875, Peak Memory: 0.191429 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0022 | Val Loss: 0.0029 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0045 | Val Loss: 0.0029 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 3.4793567657470703, Peak Memory: 0.155355 MB, Average Memory: 0.10389 MB
+INFO:__main__:Predict - Time: 0.0010037422180175781, Peak Memory: 0.003779 MB, Average Memory: 0.000859 MB
+INFO:__main__:MSE: 0.015049462870657582, R2: 0.9968524148730159.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0020067691802978516, Peak Memory: 0.191413 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0030 | Val Loss: 0.0023 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0026 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 3.056945562362671, Peak Memory: 0.155945 MB, Average Memory: 0.104607 MB
+INFO:__main__:Predict - Time: 0.0010349750518798828, Peak Memory: 0.003771 MB, Average Memory: 0.000859 MB
+INFO:__main__:MSE: 0.01600046107038629, R2: 0.997126358257921.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0026137828826904297, Peak Memory: 0.191397 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0037 | Val Loss: 0.0035 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0021 | Val Loss: 0.0028 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 3.077484607696533, Peak Memory: 0.152344 MB, Average Memory: 0.101214 MB
+INFO:__main__:Predict - Time: 0.0012233257293701172, Peak Memory: 0.003771 MB, Average Memory: 0.000859 MB
+INFO:__main__:MSE: 0.012434942406508425, R2: 0.9973554764256891.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0027265548706054688, Peak Memory: 0.191373 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0032 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0018 | Val Loss: 0.0035 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 2.8934755325317383, Peak Memory: 0.155389 MB, Average Memory: 0.103553 MB
+INFO:__main__:Predict - Time: 0.0009751319885253906, Peak Memory: 0.003771 MB, Average Memory: 0.000859 MB
+INFO:__main__:MSE: 0.013812501858456571, R2: 0.9967481553753152.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0023360252380371094, Peak Memory: 0.191357 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0023 | Val Loss: 0.0038 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0028 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 3.0749032497406006, Peak Memory: 0.153923 MB, Average Memory: 0.102321 MB
+INFO:__main__:Predict - Time: 0.0009508132934570312, Peak Memory: 0.003817 MB, Average Memory: 0.000905 MB
+INFO:__main__:MSE: 0.014321270226607247, R2: 0.9972120829203645.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 1250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 999, Val: 126, Test: 125
+INFO:__main__:Process - Time: 0.0024907588958740234, Peak Memory: 0.191341 MB, Average Memory: 0.061411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0024 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0021 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 3 s.
+INFO:__main__:Train - Time: 3.1813883781433105, Peak Memory: 0.155433 MB, Average Memory: 0.103742 MB
+INFO:__main__:Predict - Time: 0.0011239051818847656, Peak Memory: 0.003817 MB, Average Memory: 0.000905 MB
+INFO:__main__:MSE: 0.013668250124683074, R2: 0.9967915134443164.
+INFO:__main__:Running Medium Dataset...
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.002489805221557617, Peak Memory: 0.923912 MB, Average Memory: 0.301838 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0026 | Val Loss: 0.0023 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0027 | Val Loss: 0.0034 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 16 s.
+INFO:__main__:Train - Time: 16.38633108139038, Peak Memory: 0.566385 MB, Average Memory: 0.352423 MB
+INFO:__main__:Predict - Time: 0.0013425350189208984, Peak Memory: 0.005817 MB, Average Memory: 0.002905 MB
+INFO:__main__:MSE: 0.011979638385081539, R2: 0.9976932065116495.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.002363443374633789, Peak Memory: 0.923365 MB, Average Memory: 0.301443 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0029 | Val Loss: 0.0022 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0026 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 15 s.
+INFO:__main__:Train - Time: 15.284726858139038, Peak Memory: 0.562304 MB, Average Memory: 0.3486 MB
+INFO:__main__:Predict - Time: 0.0013263225555419922, Peak Memory: 0.005771 MB, Average Memory: 0.002859 MB
+INFO:__main__:MSE: 0.010306215577719444, R2: 0.9978579298102144.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.0030121803283691406, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0034 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0026 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 16 s.
+INFO:__main__:Train - Time: 16.042516231536865, Peak Memory: 0.565122 MB, Average Memory: 0.351157 MB
+INFO:__main__:Predict - Time: 0.001646280288696289, Peak Memory: 0.005771 MB, Average Memory: 0.002859 MB
+INFO:__main__:MSE: 0.011936325572505166, R2: 0.9975281831609254.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.009398698806762695, Peak Memory: 0.923287 MB, Average Memory: 0.301365 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0035 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0027 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 15 s.
+INFO:__main__:Train - Time: 15.10923433303833, Peak Memory: 0.565773 MB, Average Memory: 0.351938 MB
+INFO:__main__:Predict - Time: 0.0015091896057128906, Peak Memory: 0.005817 MB, Average Memory: 0.002905 MB
+INFO:__main__:MSE: 0.011551814551703725, R2: 0.9977370432648205.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.0030477046966552734, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0028 | Val Loss: 0.0024 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0030 | Val Loss: 0.0043 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 15 s.
+INFO:__main__:Train - Time: 14.697744607925415, Peak Memory: 0.562626 MB, Average Memory: 0.348566 MB
+INFO:__main__:Predict - Time: 0.0011601448059082031, Peak Memory: 0.005771 MB, Average Memory: 0.002859 MB
+INFO:__main__:MSE: 0.010368054146809118, R2: 0.9978147881617727.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.0021588802337646484, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0028 | Val Loss: 0.0036 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 14 s.
+INFO:__main__:Train - Time: 14.481855154037476, Peak Memory: 0.558287 MB, Average Memory: 0.344685 MB
+INFO:__main__:Predict - Time: 0.0011186599731445312, Peak Memory: 0.005817 MB, Average Memory: 0.002905 MB
+INFO:__main__:MSE: 0.011765754752869643, R2: 0.9975383309377323.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.00273895263671875, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0026 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0027 | Val Loss: 0.0031 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 14 s.
+INFO:__main__:Train - Time: 13.912616729736328, Peak Memory: 0.563389 MB, Average Memory: 0.349268 MB
+INFO:__main__:Predict - Time: 0.0010955333709716797, Peak Memory: 0.005771 MB, Average Memory: 0.002859 MB
+INFO:__main__:MSE: 0.010735745267107985, R2: 0.9979184971202238.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.0021741390228271484, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0032 | Val Loss: 0.0024 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0028 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 14 s.
+INFO:__main__:Train - Time: 13.953828811645508, Peak Memory: 0.56044 MB, Average Memory: 0.347104 MB
+INFO:__main__:Predict - Time: 0.001191854476928711, Peak Memory: 0.005817 MB, Average Memory: 0.002905 MB
+INFO:__main__:MSE: 0.011379460025700647, R2: 0.9976242724595279.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.0021660327911376953, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0026 | Val Loss: 0.0029 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0029 | Val Loss: 0.0028 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 15 s.
+INFO:__main__:Train - Time: 14.64986252784729, Peak Memory: 0.560623 MB, Average Memory: 0.346346 MB
+INFO:__main__:Predict - Time: 0.001737356185913086, Peak Memory: 0.005771 MB, Average Memory: 0.002859 MB
+INFO:__main__:MSE: 0.010100801181745304, R2: 0.9978291728845168.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 6250, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 5000, Val: 625, Test: 625
+INFO:__main__:Process - Time: 0.0031147003173828125, Peak Memory: 0.923333 MB, Average Memory: 0.301411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0030 | Val Loss: 0.0029 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0030 | Val Loss: 0.0022 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 15 s.
+INFO:__main__:Train - Time: 14.835012197494507, Peak Memory: 0.562322 MB, Average Memory: 0.348677 MB
+INFO:__main__:Predict - Time: 0.0016050338745117188, Peak Memory: 0.005817 MB, Average Memory: 0.002905 MB
+INFO:__main__:MSE: 0.009882571500807881, R2: 0.9980030157195332.
+INFO:__main__:Running Large Dataset...
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0045130252838134766, Peak Memory: 1.838941 MB, Average Memory: 0.601891 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0030 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0023 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 28 s.
+INFO:__main__:Train - Time: 27.842259883880615, Peak Memory: 1.064332 MB, Average Memory: 0.645775 MB
+INFO:__main__:Predict - Time: 0.0014483928680419922, Peak Memory: 0.008317 MB, Average Memory: 0.005405 MB
+INFO:__main__:MSE: 0.010214720452046638, R2: 0.9979070819260051.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0027723312377929688, Peak Memory: 1.838312 MB, Average Memory: 0.60139 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0026 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 29 s.
+INFO:__main__:Train - Time: 29.181591510772705, Peak Memory: 1.06216 MB, Average Memory: 0.643602 MB
+INFO:__main__:Predict - Time: 0.0014719963073730469, Peak Memory: 0.008225 MB, Average Memory: 0.005313 MB
+INFO:__main__:MSE: 0.010292076016872615, R2: 0.997903458272505.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0026047229766845703, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0029 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0024 | Val Loss: 0.0022 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 29 s.
+INFO:__main__:Train - Time: 29.20957326889038, Peak Memory: 1.063794 MB, Average Memory: 0.645087 MB
+INFO:__main__:Predict - Time: 0.002061605453491211, Peak Memory: 0.008317 MB, Average Memory: 0.005405 MB
+INFO:__main__:MSE: 0.010430130862568106, R2: 0.997792434616779.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0039157867431640625, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0025 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0020 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 31 s.
+INFO:__main__:Train - Time: 30.694234609603882, Peak Memory: 1.063739 MB, Average Memory: 0.645176 MB
+INFO:__main__:Predict - Time: 0.0015976428985595703, Peak Memory: 0.008225 MB, Average Memory: 0.005313 MB
+INFO:__main__:MSE: 0.009848268067558069, R2: 0.997857708788508.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.003637552261352539, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0026 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 29 s.
+INFO:__main__:Train - Time: 29.17383909225464, Peak Memory: 1.065539 MB, Average Memory: 0.646405 MB
+INFO:__main__:Predict - Time: 0.0013499259948730469, Peak Memory: 0.008317 MB, Average Memory: 0.005405 MB
+INFO:__main__:MSE: 0.010610517821505723, R2: 0.9978063788639225.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0025179386138916016, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0025 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0024 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 36 s.
+INFO:__main__:Train - Time: 36.016223430633545, Peak Memory: 1.066107 MB, Average Memory: 0.647326 MB
+INFO:__main__:Predict - Time: 0.002070188522338867, Peak Memory: 0.008271 MB, Average Memory: 0.005359 MB
+INFO:__main__:MSE: 0.010686431755046173, R2: 0.9978446633850598.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0033016204833984375, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0026 | Val Loss: 0.0024 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 37 s.
+INFO:__main__:Train - Time: 36.766560554504395, Peak Memory: 1.064984 MB, Average Memory: 0.646473 MB
+INFO:__main__:Predict - Time: 0.0013692378997802734, Peak Memory: 0.008271 MB, Average Memory: 0.005359 MB
+INFO:__main__:MSE: 0.009754491027639898, R2: 0.9980016594716551.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0027740001678466797, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0022 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0026 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 32 s.
+INFO:__main__:Train - Time: 32.42964959144592, Peak Memory: 1.064621 MB, Average Memory: 0.64597 MB
+INFO:__main__:Predict - Time: 0.001665353775024414, Peak Memory: 0.008317 MB, Average Memory: 0.005405 MB
+INFO:__main__:MSE: 0.010841356529081346, R2: 0.9977872730035419.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.003225088119506836, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0021 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 42 s.
+INFO:__main__:Train - Time: 42.3522572517395, Peak Memory: 1.062495 MB, Average Memory: 0.644957 MB
+INFO:__main__:Predict - Time: 0.0015032291412353516, Peak Memory: 0.008271 MB, Average Memory: 0.005359 MB
+INFO:__main__:MSE: 0.010414017406008181, R2: 0.9978439127425603.
+INFO:fivedreg.data:Starting data processing
+INFO:fivedreg.data:Data processing complete. Samples: 12500, Features: 5
+INFO:fivedreg.data:Splitting data: validation=10%, test=10%
+INFO:fivedreg.data:Data split complete. Train: 10000, Val: 1250, Test: 1250
+INFO:__main__:Process - Time: 0.0027039051055908203, Peak Memory: 1.838333 MB, Average Memory: 0.601411 MB
+INFO:fivedreg.data:Starting data standardization
+INFO:fivedreg.data:Data standardization complete
+INFO:fivedreg.neural_net:Starting training...
+INFO:fivedreg.neural_net:Epoch 20/50 | Train Loss: 0.0027 | Val Loss: 0.0027 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Epoch 40/50 | Train Loss: 0.0025 | Val Loss: 0.0030 | LR: 5.00e-03
+INFO:fivedreg.neural_net:Terminating training. Epoch 50: Max epochs reached. (Max Epochs: 50)
+INFO:fivedreg.neural_net:Training completed in 31 s.
+INFO:__main__:Train - Time: 31.410828113555908, Peak Memory: 1.061766 MB, Average Memory: 0.643116 MB
+INFO:__main__:Predict - Time: 0.0012030601501464844, Peak Memory: 0.008271 MB, Average Memory: 0.005359 MB
+INFO:__main__:MSE: 0.01126867806401619, R2: 0.9977810859636828.
+INFO:__main__:------------------------------
+INFO:__main__:Small Dataset Results
+INFO:__main__:Data set size:1000, Validation-125, Test-125 | Epochs trained 50 | Trials 10
+INFO:__main__:------------------------------
+INFO:__main__:Process - Average Time: 2.44e-03 s, Average Peak Memory: 1.94e-01 MB, Average Memory: 6.42e-02 MB
+INFO:__main__:Train - Average Time: 3.50s, Average Peak Memory: 6.04 MB, Average Memory: 5.88 MB
+INFO:__main__:Predict - Average Time: 2.07e-03s, Average Peak Memory: 4.53e-03 MB, Average Memory: 1.60e-03 MB, Average MSE: 0.014280, Average R2: 0.997121
+INFO:__main__:------------------------------
+INFO:__main__:Medium Dataset Results
+INFO:__main__:Data set size: Training-5000, Validation-625, Test-625 | Epochs trained 50 | Trials 10
+INFO:__main__:------------------------------
+INFO:__main__:Process - Average Time: 3.27e-03s, Average Peak Memory: 9.23e-01 MB, Average Memory: 3.01e-01 MB
+INFO:__main__:Train - Average Time: 14.94s, Average Peak Memory: 0.56 MB, Average Memory: 0.35 MB
+INFO:__main__:Predict - Average Time: 1.37e-03s, Average Peak Memory: 5.79e-03 MB, Average Memory: 2.88e-03 MB, Average MSE: 0.011001, Average R2: 0.997754
+INFO:__main__:------------------------------
+INFO:__main__:Large Dataset Results
+INFO:__main__:Data set size: Training-10000, Validation-1250, Test-1250 | Epochs trained: 50 | Trials: 10
+INFO:__main__:------------------------------
+INFO:__main__:Process - Average Time: 3.20e-03s, Average Peak Memory: 1.84 MB, Average Memory: 6.01e-01 MB
+INFO:__main__:Train - Average Time: 32.51s, Average Peak Memory: 1.06 MB, Average Memory: 0.65 MB
+INFO:__main__:Predict - Average Time: 1.57e-03s, Average Peak Memory: 0.01 MB, Average Memory: 5.37e-03 MB, Average MSE: 0.010436, Average R2: 0.997853

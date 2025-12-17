@@ -9,28 +9,31 @@ ENV PYTHONUNBUFFERED=1
 # Install system dependencies
 RUN apt-get update && apt-get install -y \
     curl \
+    make \
     && rm -rf /var/lib/apt/lists/*
 
 # Create app directory
 WORKDIR /app
 
+
+COPY backend/ /app/ 
+COPY scripts/ /app/scripts/
+    
+
 # Development stage
 FROM base as development
-# Copy all files
-COPY . .
 # Install the package in editable mode
 RUN pip install --no-cache-dir -e .
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
 
 # Production stage
 FROM base as production
-# Copy all files
-COPY . .
+# Note: Files are already copied in the 'base' stage above
 
-# Install PyTorch CPU-only first (before installing package to avoid dependency conflicts)
+# Install PyTorch CPU-only
 RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
 
-# Install the package (torch is already installed, so it will be skipped)
+# Install the package
 RUN pip install --no-cache-dir .
 
 # Create non-root user

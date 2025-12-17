@@ -1,7 +1,7 @@
 #!/bin/bash
 # Script to run tests inside Docker container
 
-cd /app/backend || exit 1
+cd /app || exit 1
 
 echo "Running unit tests in Docker..."
 python -m pytest -v --tb=short

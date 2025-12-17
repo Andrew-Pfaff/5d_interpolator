@@ -22,7 +22,7 @@ extensions = ['sphinx.ext.autodoc', 'sphinx.ext.napoleon', 'sphinx.ext.viewcode'
 autodoc_member_order = 'bysource'   
 
 templates_path = ['_templates']
-exclude_patterns = []
+exclude_patterns = ['interpolator.log']
 
 
 

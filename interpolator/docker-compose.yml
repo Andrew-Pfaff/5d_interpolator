@@ -1,8 +1,8 @@
 services:
   backend:
     build:
-      context: ./backend
-      dockerfile: Dockerfile
+      context: .          
+      dockerfile: backend/Dockerfile
       target: production
     container_name: signal-lab-backend
     ports:
@@ -19,6 +19,9 @@ services:
     restart: unless-stopped
     networks:
       - signal-lab-network
+    volumes:
+      - ./docs:/docs
+      - ./scripts:/app/scripts
 
   frontend:
     build:
