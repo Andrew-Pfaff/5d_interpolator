@@ -12,6 +12,9 @@ RUN apt-get update && apt-get install -y \
     make \
     && rm -rf /var/lib/apt/lists/*
 
+
+RUN chmod -R 777 /app
+
 # Create app directory
 WORKDIR /app
 
