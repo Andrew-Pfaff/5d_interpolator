@@ -15,27 +15,27 @@ cd anp50
 ```
 
 ### Docker Instructions
-* Building and starting Docker container: *
+*Building and starting Docker container:*
 ```bash
 ./interpolator/scripts/docker-start.sh
 ```
 
-_Building docs_
+*Building docs:*
 ```bash
 docker-compose run --rm backend /app/scripts/build_docs-docker.sh
 ```
 
-* Running tests *
+*Running tests:*
 ```bash
 docker-compose run --rm backend /app/scripts/run-test-suite-docker.sh
 ```
 
-* Viewing docker logs*  
+*Viewing docker logs:*  
 ```bash
 ./interpolator/scripts/docker-logs.sh
 ```
 
-* Stopping docker * 
+*Stopping docker:* 
 ```bash
 ./interpolator/scripts/docker-stop.sh
 ```

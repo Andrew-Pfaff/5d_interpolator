@@ -10,6 +10,8 @@ services:
     environment:
       - PYTHONPATH=/app
       - PYTHONUNBUFFERED=1
+      - MPLCONFIGDIR=/tmp/matplotlib_cache
+      - LOG_FILE_PATH=/tmp/interpolator.log
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
       interval: 30s
@@ -22,6 +24,7 @@ services:
     volumes:
       - ./docs:/docs
       - ./scripts:/app/scripts
+      - docs_build:/docs/build
 
   frontend:
     build:
@@ -51,3 +54,6 @@ services:
 networks:
   signal-lab-network:
     driver: bridge
+
+volumes:
+  docs_build:
