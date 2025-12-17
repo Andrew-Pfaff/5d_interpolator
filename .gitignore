@@ -31,6 +31,14 @@ env/
 .idea/
 .vscode/
 *.pkl
+*.egg-info
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+.mypy_cache/
+.tox/
 
 # Node.js / Frontend
 node_modules/
