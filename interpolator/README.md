@@ -1,12 +1,11 @@
 ### Andrew Pfaff
 # C1 Research Computing Coursework
-
-### Prerequisites
+---
+## Prerequisites
 - Python 3.12
 - Node.js 24.11
 - Docker
-
-
+---
 ## Setup Instructions
 * Retrieve the project *
 ```bash
@@ -22,6 +21,7 @@ cd anp50
 
 *Building docs:*
 ```bash
+chmod 777 /anp50/interpolator/docs
 docker-compose run --rm backend /app/scripts/build_docs-docker.sh
 ```
 
@@ -43,18 +43,46 @@ docker-compose run --rm backend /app/scripts/run-test-suite-docker.sh
 See DOCKER.md for more information. 
 
 ### Local Use Instructions
+*Setup virtual environment
 ```bash
 python3.12 -m venv c1_venv
 source c1_venv/bin/activate
 ```
 
-
+*Install package*
 ```bash
 cd interpolator/backend
 pip install -e .
 ```
 
+*Build docs*
+```bash
+./interpolator/scripts/build_docs-venv.sh
+```
 
+*Run tests*
+```bash
+./interpolator/scripts/run-test-suite-venv.sh
+```
+
+*Run application*
+```bash
+cd interpolator/backend
+uvicorn main:app --reload
+```
+
+In seperate terminal
+```bash
+cd interpolator/fontend
+npm run dev
+```
+
+
+After running, open the backend at `http://localhost:8000/` and the frontend at `http://localhost:3000/`.
+
+For more information, see the HTML docs.
+
+---
 ## Notes on the use of AI in this project:
 I have used AI to help me complete certain aspects of this project including:
 - Most of the next.js frontend.
