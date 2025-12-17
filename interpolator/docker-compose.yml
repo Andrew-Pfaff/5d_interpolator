@@ -24,7 +24,7 @@ services:
     volumes:
       - ./docs:/docs
       - ./scripts:/app/scripts
-      - /docs/build
+
 
   frontend:
     build:
@@ -54,6 +54,3 @@ services:
 networks:
   signal-lab-network:
     driver: bridge
-
-volumes:
-  docs_build:
