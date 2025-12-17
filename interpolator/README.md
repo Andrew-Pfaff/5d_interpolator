@@ -20,7 +20,7 @@ cd anp50
 ./interpolator/scripts/docker-start.sh
 ```
 
-* Building docs *
+_Building docs_
 ```bash
 docker-compose run --rm backend /app/scripts/build_docs-docker.sh
 ```
