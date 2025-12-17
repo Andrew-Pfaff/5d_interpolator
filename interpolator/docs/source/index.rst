@@ -1,5 +1,5 @@
-interpolator documentation
-==========================
+5D Interpolator Documentation
+=============================
 
 .. toctree::
    :maxdepth: 2

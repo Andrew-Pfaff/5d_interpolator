@@ -1,3 +1,6 @@
+.dockerignore
+Dockerfile
+main.py
 pyproject.toml
 fivedreg/__init__.py
 fivedreg/data.py
@@ -7,3 +10,11 @@ fivedreg.egg-info/SOURCES.txt
 fivedreg.egg-info/dependency_links.txt
 fivedreg.egg-info/requires.txt
 fivedreg.egg-info/top_level.txt
+tests/__init__.py
+tests/conftest.py
+tests/test_data.py
+tests/test_hyperparameters.py
+tests/test_main.py
+tests/test_neural_net.py
+tests/test_plots.py
+tests/test_seed.py

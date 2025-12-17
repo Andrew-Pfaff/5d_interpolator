@@ -20,9 +20,8 @@ Requires-Dist: uvicorn[standard]>=0.30
 Requires-Dist: python-multipart
 Requires-Dist: torch
 Requires-Dist: matplotlib
-Provides-Extra: test
-Requires-Dist: pytest>=8.0; extra == "test"
-Requires-Dist: pytest-asyncio>=0.23; extra == "test"
-Requires-Dist: httpx>=0.26; extra == "test"
-Requires-Dist: sphinx>=7.0; extra == "test"
-Requires-Dist: sphinx-rtd-theme>=2.0; extra == "test"
+Requires-Dist: pytest>=8.0
+Requires-Dist: pytest-asyncio>=0.23
+Requires-Dist: httpx>=0.26
+Requires-Dist: sphinx>=7.0
+Requires-Dist: sphinx-rtd-theme>=2.0

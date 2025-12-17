@@ -39,6 +39,7 @@ htmlcov/
 .cache/
 .mypy_cache/
 .tox/
+interpolator.log
 
 # Node.js / Frontend
 node_modules/

@@ -1,15 +1,16 @@
 #!/bin/bash
-# Build Sphinx docs in Docker
+# This version assumes it is running inside the container environment
 
-cd /app/docs || exit 1
+# Navigate to the absolute path defined in your Docker setup
+cd /docs || { echo "Directory /docs not found"; exit 1; }
 
 make clean
 make html
 
 if [ $? -eq 0 ]; then
-    echo "Documentation built successfully"
-    echo "Output: /app/docs/build/html/index.html"
+    echo "Documentation built successfully."
+    echo "Output: /docs/build/html/index.html"
 else
-    echo "Documentation build failed"
+    echo "Documentation build failed."
     exit 1
 fi

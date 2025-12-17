@@ -5,7 +5,7 @@
 ### 1. Build and Start Services
 ```bash
 docker-compose up --build
-```
+``` 
 
 Or simply start services
 ```bash
@@ -35,6 +35,13 @@ docker-compose logs -f frontend
 ```
 
 ## Docker Commands
+### Utility Scripts (Inside Docker)
+# Build documentation
+docker-compose run --rm backend /app/scripts/build_docs-docker.sh
+
+# Run the test suite
+docker-compose run --rm backend /app/scripts/run-test-suite-docker.sh
+
 
 ### Build Images
 ```bash
@@ -128,7 +135,7 @@ Edit `docker-compose.yml` to use development target:
 ```yaml
 backend:
   build:
-    target: development  # Change this
+    target: production
 ```
 
 This enables hot-reload for development.

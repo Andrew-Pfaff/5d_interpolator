@@ -15,7 +15,7 @@ GET /health
 Health check endpoint to verify the service is running.
 
 **Response:**
-    - ``200 OK``: JSON object ``{"message": "Hello 👋"}``.
+    - ``200 OK``: JSON object ``{"message": "Service is running"}``.
 
 POST /upload
 ~~~~~~~~~~~~
