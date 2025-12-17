@@ -1,0 +1,9 @@
+pyproject.toml
+fivedreg/__init__.py
+fivedreg/data.py
+fivedreg/neural_net.py
+fivedreg.egg-info/PKG-INFO
+fivedreg.egg-info/SOURCES.txt
+fivedreg.egg-info/dependency_links.txt
+fivedreg.egg-info/requires.txt
+fivedreg.egg-info/top_level.txt
