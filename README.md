@@ -81,19 +81,3 @@ npm run dev
 After running, open the backend at `http://localhost:8000/` and the frontend at `http://localhost:3000/`.
 
 For more information, see the HTML docs.
-
----
-## Notes on the use of AI in this project:
-I have used AI to help me complete certain aspects of this project including:
-- Most of the next.js frontend.
-- Generating the test suite
-- Setting up the main.py Fast API backend
-- Reviewing and debugging backend code
-- Helping generate shell scripts
-- Improving logging and error handling
-- Improving sphinx docs
-- Setting up and debugging docker build
-- Migrating from github to gitlab
-
-
-I have reviewed and tested all of the AI generated material.
